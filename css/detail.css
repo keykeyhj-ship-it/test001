@@ -1,0 +1,132 @@
+/* 상세 페이지 */
+
+.detail-main {
+    margin-top: 80px;
+}
+
+.page-title {
+    margin-bottom: 70px;
+    text-align: center;
+}
+
+.page-title>span {
+    color: var(--point-color);
+    font-size: 14px;
+    letter-spacing: 3px;
+}
+
+.page-title>h2 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.page-title>p {
+    color: #aeb6c5;
+    font-size: 17px;
+}
+
+/* 프로젝트 전체 */
+
+.project {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 60px;
+
+    align-items: center;
+
+    padding: 50px 0;
+    margin-bottom: 60px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* 대표 이미지 */
+
+.project-image {
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.project-image>img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* 프로젝트 설명 */
+
+.project-info {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.project-heading>span {
+    color: var(--point-color);
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.project-heading>h3 {
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.project-heading>p {
+    color: #b8c0ce;
+    line-height: 1.7;
+}
+
+/* 상세 정보 */
+
+.project-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.project-details h4 {
+    color: var(--point-color);
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.project-details p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #e0e4eb;
+}
+
+/* 기술 태그 */
+
+.project-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.project-skills>span {
+    padding: 9px 15px;
+
+    font-size: 13px;
+
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    border-radius: 20px;
+}
+
+/* 반응형 */
+
+@media (max-width: 900px) {
+
+    .project {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .project-heading>h3 {
+        font-size: 24px;
+    }
+
+}
